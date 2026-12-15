@@ -26,7 +26,7 @@ You must be **16 or older**.
 
 ## 3. Subscription
 
-- Selfward is offered as an **auto-renewing subscription** (monthly or yearly).
+- Selfward is offered as an **auto-renewing subscription** (monthly, 3-month, 6-month or yearly).
   Prices are shown in the app before you buy, in your local currency.
 - New subscribers may get a **free trial**. The length is shown before you
   start. If you do not cancel at least 24 hours before the trial ends, the
